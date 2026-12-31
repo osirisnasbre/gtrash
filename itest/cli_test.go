@@ -67,7 +67,7 @@ func assertContains(t *testing.T, s string, substr string, msg ...string) {
 
 	if !strings.Contains(s, substr) {
 		if len(msg) > 0 {
-			t.Logf(msg[0])
+			t.Log(msg[0])
 		}
 		t.Errorf("%q does not contain %q", s, substr)
 	}
@@ -78,7 +78,7 @@ func assertEqual(t *testing.T, got string, want string, msg ...string) {
 
 	if want != got {
 		if len(msg) > 0 {
-			t.Logf(msg[0])
+			t.Log(msg[0])
 		}
 		t.Errorf("does not match\nExpected:\n\t%q\nActual:\n\t%q\n", want, got)
 	}
